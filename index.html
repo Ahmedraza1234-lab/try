@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>TRS PORTAL - Official</title>
+  
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet"/>
+  
+  <style>
+    :root { --trs-blue: #0a4d8c; --trs-green: #198754; --trs-dark: #1a1c23; --light: #f5f6fa; }
+    body { font-family: 'Poppins', sans-serif; background: var(--light); color: #333; overflow-x: hidden; }
+    .hidden-section { display: none !important; }
+
+    /* Home Styles */
+    .nav-logo-img { height: 75px; width: 75px; border-radius: 8px; }
+    .hero-section { background: linear-gradient(rgba(10, 77, 140, 0.9), rgba(0, 0, 0, 0.9)), url('https://images.unsplash.com/photo-1557804506-669a67965ba0'); background-size: cover; color: white; padding: 100px 0; }
+    .ceo-card { background: white; border-radius: 25px; overflow: hidden; box-shadow: 0 15px 35px rgba(0,0,0,0.1); border-bottom: 8px solid var(--trs-green); margin-top: -50px; }
+    .ceo-img { width: 100%; height: 480px; object-fit: cover; }
+    
+    /* Social Media 3 Links */
+    .social-link-box a { width: 45px; height: 45px; display: inline-flex; align-items: center; justify-content: center; border-radius: 50%; color: white; margin-right: 12px; font-size: 1.2rem; transition: 0.3s; }
+    .social-link-box a:hover { transform: scale(1.1); opacity: 0.9; }
+
+    /* Product Zoom */
+    .prod-img-fixed { width: 100%; height: 160px; object-fit: cover; border-radius: 12px; border: 1px solid #ddd; cursor: zoom-in; transition: 0.3s; }
+    .prod-img-fixed:hover { transform: scale(1.05); }
+
+    /* Sidebar & Main */
+    .sidebar { width: 260px; background: var(--trs-dark); height: 100vh; position: fixed; left: 0; top: 0; z-index: 1000; overflow-y: auto; }
+    .main-content { margin-left: 260px; padding: 25px; min-height: 100vh; }
+    .sidebar-link { padding: 12px 20px; display: flex; align-items: center; color: #94a3b8; text-decoration: none; font-size: 0.85rem; border-left: 4px solid transparent; transition: 0.2s; }
+    .sidebar-link i { margin-right: 12px; font-size: 1.1rem; }
+    .sidebar-link:hover, .sidebar-link.active { background: #2d3748; color: white; border-left-color: var(--trs-green); }
+
+    .stat-card { background: white; border-radius: 15px; padding: 20px; border: 1px solid #e2e8f0; margin-bottom: 20px; }
+    .stat-value { font-size: 24px; font-weight: 700; color: #1e293b; }
+
+    @media (max-width: 992px) { .sidebar { left: -260px; } .main-content { margin-left: 0; } }
+  </style>
+</head>
+<body>
+
+<div id="home-page">
+  <nav class="navbar navbar-expand-lg bg-white sticky-top shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold d-flex align-items-center" href="#">
+        <img src="WhatsApp Image 2026-04-10 at 3.04.16 PM.jpeg" class="nav-logo-img me-2"/>
+        <span style="color: var(--trs-blue)">TEAM <span style="color: var(--trs-green)">RISING STAR</span></span>
+      </a>
+    </div>
+  </nav>
+
+  <header class="hero-section text-center">
+    <div class="container">
+      <h4 class="fw-bold mb-3" style="color: var(--trs-green);">Best Quality, Better Services</h4>
+      <h1 class="display-4 fw-bold mb-4">Your Success Starts With One Step</h1>
+      <p class="lead mb-5 opacity-75">Join our community and start your online business journey today.</p>
+    </div>
+  </header>
+
+  <section class="py-5">
+    <div class="container">
+      <div class="ceo-card">
+        <div class="row g-0 align-items-center">
+          <div class="col-lg-5"><img src="WhatsApp Image 2026-04-11 at 4.43.13 AM.jpeg" class="ceo-img" /></div>
+          <div class="col-lg-7 p-4 p-md-5">
+            <h5 class="text-primary fw-bold mb-1">CEO & Founder</h5>
+            <h2 class="display-6 fw-bold mb-0">Mr. Kashif</h2>
+            <p class="text-muted fw-bold mb-4">(Business Consultant and Youngest Entrepreneur)</p>
+            <p class="fs-5 mb-4 italic">"Our company provides opportunities for online business. You are just one step away from your success."</p>
+            
+            <div class="social-link-box">
+              <a href="https://wa.me/923704214137" style="background:#25D366;"><i class="bi bi-whatsapp"></i></a>
+              <a href="https://facebook.com/yourlink" style="background:#1877F2;"><i class="bi bi-facebook"></i></a>
+              <a href="https://instagram.com/yourlink" style="background:#E4405F;"><i class="bi bi-instagram"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-5 bg-white">
+    <div class="container text-center">
+      <h3 class="fw-bold mb-5">Featured Products</h3>
+      <div class="row g-3">
+        <div class="col-6 col-md-2"><img src="WhatsApp Image 2026-04-11 at 7.43.24 PM.jpeg" class="prod-img-fixed" onclick="zoomImg(this.src)"></div>
+        <div class="col-6 col-md-2"><img src="WhatsApp Image 2026-04-11 at 7.43.25 PM.jpeg" class="prod-img-fixed" onclick="zoomImg(this.src)"></div>
+        <div class="col-6 col-md-2"><img src="WhatsApp Image 2026-04-11 at 11.46.26 PM.jpeg" class="prod-img-fixed" onclick="zoomImg(this.src)"></div>
+        <div class="col-6 col-md-2"><img src="WhatsApp Image 2026-04-11 at 11.46.27 PM.jpeg" class="prod-img-fixed" onclick="zoomImg(this.src)"></div>
+        <div class="col-6 col-md-2"><img src="WhatsApp Image 2026-04-12 at 12.02.19 AM.jpeg" class="prod-img-fixed" onclick="zoomImg(this.src)"></div>
+        <div class="col-6 col-md-2"><img src="WhatsApp Image 2026-04-12 at 12.06.26 AM.jpeg" class="prod-img-fixed" onclick="zoomImg(this.src)"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-5 bg-light" id="plans">
+    <div class="container">
+      <div class="row g-4 text-center">
+        <div class="col-md-3"><div class="card p-4 border-0 shadow-sm"><h5>Starter</h5><h2>1,500</h2><button class="btn btn-primary w-100 mt-3" onclick="goStep2()">Join</button></div></div>
+        <div class="col-md-3"><div class="card p-4 border-0 shadow-sm"><h5>Basic</h5><h2>3,000</h2><button class="btn btn-primary w-100 mt-3" onclick="goStep2()">Join</button></div></div>
+        <div class="col-md-3"><div class="card p-4 border-0 shadow-sm"><h5>Premium</h5><h2>4,500</h2><button class="btn btn-primary w-100 mt-3" onclick="goStep2()">Join</button></div></div>
+        <div class="col-md-3"><div class="card p-4 border-0 shadow-sm"><h5>Elite</h5><h2>6,000</h2><button class="btn btn-primary w-100 mt-3" onclick="goStep2()">Join</button></div></div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<div id="pay-page" class="hidden-section py-5">
+  <div class="container text-center">
+    <div class="card p-4 shadow mx-auto" style="max-width: 450px;">
+      <h4 class="fw-bold mb-4">Finalize Payment</h4>
+      <p class="small">Upload screenshot for Admin Approval</p>
+      <input type="text" id="user-name" class="form-control mb-3" placeholder="Member Name"/>
+      <input type="file" id="pay-ss" class="form-control mb-4">
+      <button class="btn btn-success w-100 rounded-pill fw-bold py-3" onclick="submitToAdmin()">SUBMIT FOR APPROVAL</button>
+    </div>
+  </div>
+</div>
+
+<div id="dash-page" class="hidden-section">
+  <div class="sidebar">
+    <div class="sidebar-header text-center py-4"><img src="WhatsApp Image 2026-04-10 at 3.04.16 PM.jpeg" class="nav-logo-img mb-2"/></div>
+    <nav>
+      <a href="#" class="sidebar-link active"><i class="bi bi-grid-fill"></i> Dashboard</a>
+      <a href="#" class="sidebar-link"><i class="bi bi-people-fill"></i> Downline</a>
+      <a href="#" class="sidebar-link"><i class="bi bi-cash-stack"></i> Earnings</a>
+      <a href="#" class="sidebar-link"><i class="bi bi-wallet2"></i> Payouts</a>
+      <a href="#" class="sidebar-link"><i class="bi bi-bank"></i> Deposits</a>
+      <a href="#" class="sidebar-link"><i class="bi bi-shield-check"></i> KYC Status</a>
+      <a href="#" class="sidebar-link"><i class="bi bi-person"></i> Profile</a>
+      <a href="#" class="sidebar-link text-danger mt-4" onclick="location.reload()"><i class="bi bi-power"></i> Logout</a>
+    </nav>
+  </div>
+
+  <div class="main-content">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+      <h4 class="fw-bold">Welcome, <span id="d-name">User</span></h4>
+      <span class="badge bg-warning text-dark px-3 py-2 rounded-pill">Status: Pending Approval</span>
+    </div>
+
+    <div class="row g-3 mb-4">
+      <div class="col-md-4"><div class="stat-card"><h6>Earnings</h6><div class="stat-value">RS 0.00</div></div></div>
+      <div class="col-md-4"><div class="stat-card"><h6>My Points</h6><div class="stat-value">0</div></div></div>
+      <div class="col-md-4"><div class="stat-card"><h6>Team Size</h6><div class="stat-value">0</div></div></div>
+    </div>
+
+    <div class="stat-card">
+      <h6 class="fw-bold mb-4">Our Complete Catalog</h6>
+      <div class="row g-3">
+        
+        <div class="col-4 col-md-2"><img src="./WhatsApp Image 2026-04-11 at 11.46.26 PM.jpeg" class="prod-img-fixed" onclick="zoomImg(this.src)"></div>
+        <div class="col-4 col-md-2"><img src="./WhatsApp Image 2026-04-11 at 11.46.27 PM.jpeg" class="prod-img-fixed" onclick="zoomImg(this.src)"></div>
+        <div class="col-4 col-md-2"><img src="./WhatsApp Image 2026-04-11 at 11.46.27 PM.jpeg" class="prod-img-fixed" onclick="zoomImg(this.src)"></div>
+        
+        <div class="col-4 col-md-2"><img src="./WhatsApp Image 2026-04-11 at 7.43.24 PM.jpeg" class="prod-img-fixed" onclick="zoomImg(this.src)"></div>
+        <div class="col-4 col-md-2"><img src="./WhatsApp Image 2026-04-11 at 7.43.25 PM.jpeg" class="prod-img-fixed" onclick="zoomImg(this.src)"></div>
+        <div class="col-4 col-md-2"><img src="./WhatsApp Image 2026-04-12 at 12.02.19 AM.jpeg" class="prod-img-fixed" onclick="zoomImg(this.src)"></div>
+        <div class="col-4 col-md-2"><img src="./WhatsApp Image 2026-04-12 at 12.06.26 AM.jpeg" class="prod-img-fixed" onclick="zoomImg(this.src)"></div>
+        <div class="col-4 col-md-2"><img src="./WhatsApp Image 2026-04-13 at 9.12.41 AM.jpeg" class="prod-img-fixed" onclick="zoomImg(this.src)"></div>
+        <div class="col-4 col-md-2"><img src="./WhatsApp Image 2026-04-13 at 9.12.42 AM (1).jpeg" class="prod-img-fixed" onclick="zoomImg(this.src)"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="zoomModal" tabindex="-1">
+  <div class="modal-dialog modal-dialog-centered modal-lg">
+    <div class="modal-content bg-transparent border-0 text-center">
+      <img id="modalImg" src="" class="img-fluid rounded shadow-lg border border-3 border-white">
+    </div>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+  function goStep2() {
+    document.getElementById('home-page').classList.add('hidden-section');
+    document.getElementById('pay-page').classList.remove('hidden-section');
+    window.scrollTo(0,0);
+  }
+
+  function submitToAdmin() {
+    const name = document.getElementById('user-name').value;
+    if(!name) return alert("Please enter name!");
+    document.getElementById('d-name').innerText = name;
+    document.getElementById('pay-page').classList.add('hidden-section');
+    document.getElementById('dash-page').classList.remove('hidden-section');
+  }
+
+  function zoomImg(src) {
+    document.getElementById('modalImg').src = src;
+    new bootstrap.Modal(document.getElementById('zoomModal')).show();
+  }
+</script>
+</body>
+</html>
